@@ -1,0 +1,2 @@
+﻿voice/ogg/chXXXXXXXXXX.ogg をここに入れてから インストール.bat を実行すると、ゲームフォルダへ移動します。
+(Put your voice files here and run the bat; they will be moved into the game folder.)

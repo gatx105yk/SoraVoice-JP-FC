@@ -1,0 +1,16 @@
+LIBRARY "dsound.dll"
+EXPORTS
+; Ordinals match the real System32\dsound.dll exactly. ED6_WIN.exe imports
+; DirectSoundCreate by ordinal (#1), so @1 must not move.
+DirectSoundCreate            = Hooked_DirectSoundCreate            @1
+DirectSoundEnumerateA        = Fwd_DirectSoundEnumerateA           @2
+DirectSoundEnumerateW        = Fwd_DirectSoundEnumerateW           @3
+DllCanUnloadNow              = Fwd_DllCanUnloadNow                 @4
+DllGetClassObject            = Fwd_DllGetClassObject               @5
+DirectSoundCaptureCreate     = Fwd_DirectSoundCaptureCreate        @6
+DirectSoundCaptureEnumerateA = Fwd_DirectSoundCaptureEnumerateA    @7
+DirectSoundCaptureEnumerateW = Fwd_DirectSoundCaptureEnumerateW    @8
+GetDeviceID                  = Fwd_GetDeviceID                     @9
+DirectSoundFullDuplexCreate  = Fwd_DirectSoundFullDuplexCreate     @10
+DirectSoundCreate8           = Fwd_DirectSoundCreate8              @11
+DirectSoundCaptureCreate8    = Fwd_DirectSoundCaptureCreate8       @12

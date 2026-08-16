@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|Win32">
+      <Configuration>Test</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Rls_Log|Win32">
+      <Configuration>Rls_Log</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\src\ed_voice\asm\asm.h" />
+    <ClInclude Include="..\..\src\ed_voice\bridge\bridge.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\load_config.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\rnd_voice.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\sora_voice.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\voice_id_mapping.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\voice_table.h" />
+    <ClInclude Include="..\..\src\ed_voice\core\talk_hook.h" />
+    <ClInclude Include="..\..\src\ed_voice\ed_voice.h" />
+    <ClInclude Include="..\..\src\ed_voice\global\addresses.h" />
+    <ClInclude Include="..\..\src\ed_voice\global\config.h" />
+    <ClInclude Include="..\..\src\ed_voice\global\global.h" />
+    <ClInclude Include="..\..\src\ed_voice\global\info.h" />
+    <ClInclude Include="..\..\src\ed_voice\global\signals.h" />
+    <ClInclude Include="..\..\src\ed_voice\player\decoder.h" />
+    <ClInclude Include="..\..\src\ed_voice\player\decoders.h" />
+    <ClInclude Include="..\..\src\ed_voice\player\player.h" />
+    <ClInclude Include="..\..\src\ed_voice\player\player_base.h" />
+    <ClInclude Include="..\..\src\ed_voice\player\sound_buffer.h" />
+    <ClInclude Include="..\..\src\ed_voice\startup\scan_group.h" />
+    <ClInclude Include="..\..\src\ed_voice\startup\scan_groups_dcl.h" />
+    <ClInclude Include="..\..\src\ed_voice\startup\scan_group_common.h" />
+    <ClInclude Include="..\..\src\ed_voice\startup\startup.h" />
+    <ClInclude Include="..\..\src\ed_voice\startup\string_patch.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\build_date.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\create_dsound.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\events.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\load_ogg_apis.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\log.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\mem.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\mem_matcher.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\mem_scanner.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\module_info.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\section_info.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\str.h" />
+    <ClInclude Include="..\..\src\ed_voice\utils\win_title.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\src\ed_voice\asm\asm_sora.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\asm\asm_tits.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\asm\asm_titsl.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\asm\asm_za.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\bridge\bridge.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\bridge\bridge_dat.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\bridge\bridge_scnp.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\core\load_config.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\core\rnd_voice.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\core\sora_voice.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\core\voice_table.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\core\talk_hook.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\ed_voice.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\global\global.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\decoder.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\decoders.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\decoder_ffmpeg.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\decoder_ogg.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\decoder_wav.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\player.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\player\sound_buffer.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\scan_group.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\scan_group_sora.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\scan_group_tits.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\scan_group_titsl.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\scan_group_za.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\startup.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\startup\string_patch.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\create_dsound.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\events.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\load_ogg_apis.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\mem.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\mem_matcher.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\module_info.cpp" />
+    <ClCompile Include="..\..\src\ed_voice\utils\win_title.cpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{720642e1-0cc3-46a0-812e-6dec5119391f}</ProjectGuid>
+    <RootNamespace>ed_voice</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Rls_Log|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\props\common.props" />
+    <Import Project="..\props\def.props" />
+    <Import Project="..\props\ed_voice.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\props\common.props" />
+    <Import Project="..\props\def.props" />
+    <Import Project="..\props\ed_voice.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\props\common.props" />
+    <Import Project="..\props\def.props" />
+    <Import Project="..\props\release.props" />
+    <Import Project="..\props\ed_voice.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Rls_Log|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\props\common.props" />
+    <Import Project="..\props\def.props" />
+    <Import Project="..\props\release_log.props" />
+    <Import Project="..\props\ed_voice.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

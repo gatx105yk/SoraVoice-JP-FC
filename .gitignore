@@ -1,0 +1,23 @@
+# ビルド生成物
+/bin/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.tlog
+*.log
+.vs/
+
+# 第三者ライブラリ（各自で用意する。README の Building を参照）
+/extlibs/
+/YY-Thunks-Objs/
+/YY-Thunks/
+
+# ゲーム資産は一切置かない
+*.ogg
+*._SN
+*.dat
+*.dir

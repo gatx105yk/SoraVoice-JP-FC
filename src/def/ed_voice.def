@@ -1,0 +1,4 @@
+LIBRARY "ed_voice.dll"
+EXPORTS
+StartUp @1
+SetGameDSound @2
