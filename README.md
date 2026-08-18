@@ -1,10 +1,48 @@
 # SoraVoice for the Japanese PC release of *Trails in the Sky FC*
+### 日本語 PC 版『英雄伝説 空の軌跡 FC』ボイス MOD（導入キット）
 
-> **Install / 導入はこちら** — download **[`release/SoraVoice-JP-FC_kit.zip`](release/SoraVoice-JP-FC_kit.zip)**
-> and follow [`kit/README_ja.md`](kit/README_ja.md)（日本語）/ [`kit/README.md`](kit/README.md) (English).
-> Three steps, no Python. The kit only adds files and **never modifies the game executable**.
-> Voice files are not included — you supply your own. **One-time release; no further updates are planned.**
+## 日本語
 
+日本語 PC 版『英雄伝説 空の軌跡 FC』（`ED6_WIN.exe`、ファルコム公式アップデート **1.0.4.7** 適用後）で、
+Evolution 版の音声を鳴らすための**導入キット**です。ZhenjianYang 氏の
+[SoraVoice (Lite)](https://github.com/ZhenjianYang/SoraVoice) を土台にしています。
+
+**導入（3 ステップ・Python 不要）**
+
+1. [`release/SoraVoice-JP-FC_kit.zip`](release/SoraVoice-JP-FC_kit.zip) を落として展開する
+2. ご自身で用意した音声（`ch*.ogg`）を、キットの `voice\ogg` に入れる
+3. `インストール.bat` をダブルクリックし、ゲームフォルダ（`ED6_WIN.exe` がある場所）を指定する
+
+`[OK]` が並べば完了です。詳しい手順・既知の事項は [`kit/README_ja.md`](kit/README_ja.md) にあります。
+
+**お読みください**
+
+- キットは**ファイルを足すだけで、ゲームの exe には一切触りません**。やめたくなったら `DSOUND.dll` と
+  `voice` フォルダを消すだけで元に戻ります
+- **音声ファイル・シナリオ・ゲーム本体は含みません**（すべて日本ファルコムの著作物です）。
+  音声はご自身でご用意ください。入手方法はここでは扱いません
+- 通信は行いません。書き出すのはゲームフォルダ内の `voice\ed_voice.log` だけです。
+  配布物に作者の個人情報は含めていません
+- **一回限りの公開です。追加のアップデートやサポートの予定はありません。**
+  不具合の報告は読みますが、対応はお約束できません
+- 解析・プログラム・検証ツール・文書は Anthropic の **Claude（Claude Code）**と一緒に作りました。
+  書いてあることは実機・実バイト・第三者の配置と突き合わせて確かめていますが、
+  見ず知らずの人のパッチと同じ目で読んでください
+- 謝辞は [`CREDITS.md`](CREDITS.md) に。先人が公開してくれたコードとデータが無ければ、
+  日本語版で声を鳴らすことはできませんでした
+
+> **これは何ではないか** — 本キットは**日本語ディスク版**（Falcom の PC 版）に音声を足すものです。
+> 英語版（XSEED / Steam / GOG）に日本語テキストを戻すいわゆる "JP script" パッチとは別物で、
+> 英語版には使えません。
+
+技術的な話（64KB 超えの scena をどう鳴らしたか、DSOUND プロキシのエクスポート修正、検証の方法）は
+以下の英語部分と [`docs/`](docs) にあります。
+
+---
+
+## English
+
+*(Japanese readers: see the section above.)*
 
 Voice-acting patch for the **Japanese PC edition** of
 *英雄伝説 空の軌跡 FC* (`ED6_WIN.exe`), built on
@@ -17,6 +55,10 @@ affect every platform.
 **No game data is distributed here.** Voice files, scripts and executables all
 belong to Nihon Falcom. This repository contains source code and documentation
 only.
+
+**What this is not.** This targets the **Japanese PC release** (Falcom's own disc
+edition). It is unrelated to the "JP script" patches that restore Japanese text on
+the Western (XSEED / Steam / GOG) release, and it does not work with those builds.
 
 ### What you have to supply yourself
 
