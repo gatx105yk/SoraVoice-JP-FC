@@ -58,7 +58,9 @@ static void buf_reserve(buf_t *b,size_t need){if(b->cap>=need)return;size_t c=b-
 static void buf_push(buf_t *b,uint8_t v){buf_reserve(b,b->n+1);b->p[b->n++]=v;}
 static void buf_append(buf_t *b,const uint8_t *p,size_t n){buf_reserve(b,b->n+n);memcpy(b->p+b->n,p,n);b->n+=n;}
 
-static uint8_t *read_file(const char *path,size_t *n){FILE*f=fopen(path,"rb");if(!f)return NULL;fseek(f,0,SEEK_END);long L=ftell(f);fseek(f,0,SEEK_SET);uint8_t*p=(uint8_t*)malloc(L>0?L:1);if(L>0&&fread(p,1,L,f)!=(size_t)L){fclose(f);free(p);return NULL;}fclose(f);*n=(size_t)L;return p;}
+/* The buffer is always NUL-terminated one byte past *n, so the text files
+   (manifest.txt, ogg_expected.txt) can be walked with strtok. */
+static uint8_t *read_file(const char *path,size_t *n){FILE*f=fopen(path,"rb");if(!f)return NULL;fseek(f,0,SEEK_END);long L=ftell(f);fseek(f,0,SEEK_SET);uint8_t*p=(uint8_t*)malloc((L>0?(size_t)L:0)+1);if(!p){fclose(f);return NULL;}if(L>0&&fread(p,1,L,f)!=(size_t)L){fclose(f);free(p);return NULL;}fclose(f);p[L>0?L:0]=0;*n=(size_t)L;return p;}
 static int write_file(const char *path,const uint8_t *p,size_t n){FILE*f=fopen(path,"wb");if(!f)return 0;int ok=fwrite(p,1,n,f)==n;fclose(f);return ok;}
 
 /* ------------------------------------------------------------------ Falcom BZ decompress */
